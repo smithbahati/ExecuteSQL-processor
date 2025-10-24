@@ -1,0 +1,11 @@
+Manifest-Version: 1.0
+Nar-Id: nifi-executesql-nar
+Nar-Group: com.example.nifi
+Nar-Version: 1.0.0
+Nar-Dependency-Group: org.apache.nifi
+Nar-Dependency-Id: nifi-standard-services-api-nar
+Nar-Dependency-Version: 1.23.2
+Build-Tag: HEAD
+Build-Revision: Unknown
+Build-Branch: Unknown
+Build-Timestamp: Unknown
